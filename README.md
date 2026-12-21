@@ -1,12 +1,14 @@
 # System Prompt Library
 
-[![Prompts Site](https://img.shields.io/badge/Visit-prompts.danielrosehill.com-blue?style=for-the-badge)](https://prompts.userwebsite.com) [![Agent Configs](https://img.shields.io/badge/Visit-agents.danielrosehill.com-green?style=for-the-badge)](https://agents.danielrosehill.com)
+[![Prompts Site](https://img.shields.io/badge/Visit-prompts.danielrosehill.com-blue?style=for-the-badge)](https://prompts.danielrosehill.com) [![Agent Configs](https://img.shields.io/badge/Visit-agents.danielrosehill.com-green?style=for-the-badge)](https://agents.danielrosehill.com)
 
 [![View Index](https://img.shields.io/badge/View-Index-blue?style=for-the-badge)](index/index.md) [![View JSON](https://img.shields.io/badge/View-JSON_Index-green?style=for-the-badge)](index/index.json) [![View CSV](https://img.shields.io/badge/View-CSV_Index-orange?style=for-the-badge)](index/index.csv)
 
 ![alt text](images/banner.webp)
 
 **Write-up:** [My AI prompt libraries, and which one to use](https://blog.danielrosehill.com/posts/ai-prompt-libraries-which-one-to-use-tngfmp/)
+
+**Try in browser:** [Search and adapt prompts from this library online](https://socialistic.ai/en/skill/system-prompt-library-8917f3?utm_source=github&utm_medium=readme&utm_campaign=20261213-static-page-skill-creators&utm_content=hyperlink) (companion to [prompts.danielrosehill.com](https://prompts.danielrosehill.com), no local setup required)
 
 <!-- BEGIN_STATS_SECTION -->
 ## Library Statistics
